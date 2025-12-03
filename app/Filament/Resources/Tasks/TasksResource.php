@@ -47,4 +47,8 @@ class TasksResource extends Resource
             'edit' => EditTasks::route('/{record}/edit'),
         ];
     }
+            public static function getNavigationGroup(): ?string
+{
+    return 'Managment';
+}
 }

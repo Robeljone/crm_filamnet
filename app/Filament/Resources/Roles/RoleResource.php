@@ -22,6 +22,7 @@ class RoleResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'Role';
 
+
     public static function form(Schema $schema): Schema
     {
         return RoleForm::configure($schema);
@@ -47,4 +48,9 @@ class RoleResource extends Resource
             'edit' => EditRole::route('/{record}/edit'),
         ];
     }
+
+    public static function getNavigationGroup(): ?string
+{
+    return 'Setting';
+}
 }

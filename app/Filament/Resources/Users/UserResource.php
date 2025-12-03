@@ -83,4 +83,9 @@ class UserResource extends Resource
             'index' => ManageUsers::route('/'),
         ];
     }
+
+        public static function getNavigationGroup(): ?string
+{
+    return 'Setting';
+}
 }

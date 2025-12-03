@@ -57,4 +57,9 @@ class CityResource extends Resource
             ->modifyQueryUsing(fn (Builder $query) => $query->where('active', false)),
     ];
 }
+
+    public static function getNavigationGroup(): ?string
+{
+    return 'Setting';
+}
 }

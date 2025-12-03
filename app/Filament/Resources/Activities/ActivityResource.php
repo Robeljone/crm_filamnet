@@ -47,4 +47,8 @@ class ActivityResource extends Resource
             'edit' => EditActivity::route('/{record}/edit'),
         ];
     }
+        public static function getNavigationGroup(): ?string
+{
+    return 'Managment';
+}
 }
