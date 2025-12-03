@@ -49,6 +49,6 @@ class ActivityResource extends Resource
     }
         public static function getNavigationGroup(): ?string
 {
-    return 'Managment';
+    return 'Tasks';
 }
 }

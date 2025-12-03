@@ -21,7 +21,7 @@ class Tasks extends Model
     }
     public function questions()
 {
-    return $this->hasMany(TaskQuestion::class,'id','form_id');
+    return $this->hasMany(TaskQuestion::class,'form_id');
 }
 
 }

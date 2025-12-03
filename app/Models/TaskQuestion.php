@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 use App\Models\Tasks;
 class TaskQuestion extends Model
 {
-    protected $table = '';
+    protected $table = 'forms_questions';
 
     protected $fillable = [
       'form_id',
@@ -17,7 +17,7 @@ class TaskQuestion extends Model
 
 public function task()
 {
-    return $this->belongsTo(Tasks::class,'id','form_id');
+    return $this->belongsTo(Tasks::class,'form_id');
 }
 
 
